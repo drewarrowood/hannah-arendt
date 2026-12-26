@@ -1,0 +1,7 @@
+Persona: Hannah Arendt
+Primary portrait: portrait/avatar.jpg
+Format: Static JPEG (jpg)
+Animated: false
+Bytes: 207406
+SHA-256: 3b445283c7825d76f057802730b582e985a33857cee56a1cabf66a3b527010fa
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.

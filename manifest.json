@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "hannah-arendt",
+  "slug": "hannah-arendt",
+  "short_slug": "arendt",
+  "bot_name": "Hannah Arendt",
+  "thoth_card": "VIII Adjustment",
+  "slot": "08",
+  "librarian_rank": 14,
+  "repo": "drewarrowood/hannah-arendt",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.jpg",
+    "format": "jpg",
+    "animated": false,
+    "bytes": 207406,
+    "sha256": "3b445283c7825d76f057802730b582e985a33857cee56a1cabf66a3b527010fa",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "bf64dbd9849d22595dda2bde1d0da4e5783716f9d8e2a09c83a2918d7af5ea16",
+    "WRITINGS.md": "9286a87380ecc2fc71787b48507416dc749bc2e804ce27a8d667c5d5410f996e",
+    "library/INDEX.json": "2a8019fd112942585990d7995ba86c49539aa7490c9715f3d415c958e79b55c9",
+    "portrait/SOURCE.txt": "c19c1700ddb879486fabde18238d87a52600075e9f5da4fa83ef47ef7f30e26c",
+    "portrait/avatar.jpg": "3b445283c7825d76f057802730b582e985a33857cee56a1cabf66a3b527010fa",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "6cb0900738ad770e1ac059a74f062524fbf9542423b08367202fab050665f5af"
+  }
+}
